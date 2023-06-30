@@ -1,7 +1,5 @@
 Welcome to the Radonix- wiki!
 
-## Introduction
-
 Please read this book before using the product to ensure proper use of the controller and its related software.
 
 This book provides information on how to install and operate Radonics PC-Pro LAN and PC-Smart controllers for router machines. Having basic knowledge of industrial electricity is essential to make use of this information. Information about the drive motors used in the machine and their wiring is also required as supplementary information for the necessary electrical panel setup.
